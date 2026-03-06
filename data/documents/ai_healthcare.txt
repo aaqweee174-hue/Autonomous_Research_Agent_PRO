@@ -1,0 +1,9 @@
+Artificial Intelligence (AI) is transforming the healthcare industry by improving diagnosis, treatment planning, and patient monitoring.
+
+AI-powered systems can analyze large amounts of medical data to detect diseases such as cancer, diabetes, and heart conditions at early stages. Machine learning models are widely used in medical imaging to identify abnormalities in X-rays, CT scans, and MRI images.
+
+Another major use of AI in healthcare is predictive analytics. Hospitals use AI to predict patient readmissions and optimize treatment plans. AI also helps doctors by providing clinical decision support systems that suggest the best treatment based on medical history.
+
+AI-driven chatbots and virtual health assistants are also helping patients schedule appointments, monitor symptoms, and receive medical advice.
+
+Overall, AI improves healthcare efficiency, reduces costs, and enhances patient outcomes.
