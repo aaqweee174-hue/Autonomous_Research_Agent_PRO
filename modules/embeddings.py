@@ -1,21 +1,22 @@
 # modules/embeddings.py
-
 import sys
 import os
 
-# Add project root to path (needed for Streamlit Cloud)
+# Add root project folder to Python path
 sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 
-from config import OPENAI_API_KEY, EMBED_MODEL
+# Now import config safely
+import config
 from openai import OpenAI
 
-# Initialize OpenAI client
+# Use keys from config
+OPENAI_API_KEY = config.OPENAI_API_KEY
+EMBED_MODEL = config.EMBED_MODEL
+
 client = OpenAI(api_key=OPENAI_API_KEY)
 
 def get_embedding(text: str):
-    """
-    Get embedding vector for a given text using OpenAI embeddings API
-    """
+    """Return embedding vector for a given text"""
     try:
         response = client.embeddings.create(
             model=EMBED_MODEL,
